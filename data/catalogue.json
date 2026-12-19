@@ -1,0 +1,532 @@
+{
+  "_note": "Mock catalogue. Product names and codes are invented.",
+  "products": [
+    {
+      "id": "XD500",
+      "name": "XD500 low-voltage drive",
+      "type": "drive"
+    },
+    {
+      "id": "CX800",
+      "name": "CX800 drive cabinet",
+      "type": "cabinet"
+    },
+    {
+      "id": "SP100",
+      "name": "SP100 switchgear panel",
+      "type": "panel"
+    }
+  ],
+  "models": [
+    {
+      "id": "xd500-r5",
+      "name": "XD500 drive, frame R5",
+      "lods": [
+        {
+          "level": 0,
+          "url": "/models/xd500-r5/lod0.glb",
+          "sizeMb": 6.2
+        },
+        {
+          "level": 1,
+          "url": "/models/xd500-r5/lod1.glb",
+          "sizeMb": 1.2
+        },
+        {
+          "level": 2,
+          "url": "/models/xd500-r5/lod2.glb",
+          "sizeMb": 0.21
+        }
+      ]
+    },
+    {
+      "id": "xd500-r6",
+      "name": "XD500 drive, frame R6",
+      "lods": [
+        {
+          "level": 0,
+          "url": "/models/xd500-r6/lod0.glb",
+          "sizeMb": 9.8
+        },
+        {
+          "level": 1,
+          "url": "/models/xd500-r6/lod1.glb",
+          "sizeMb": 2.0
+        },
+        {
+          "level": 2,
+          "url": "/models/xd500-r6/lod2.glb",
+          "sizeMb": 0.33
+        }
+      ]
+    },
+    {
+      "id": "xd500-r7",
+      "name": "XD500 drive, frame R7",
+      "lods": [
+        {
+          "level": 0,
+          "url": "/models/xd500-r7/lod0.glb",
+          "sizeMb": 14.5
+        },
+        {
+          "level": 1,
+          "url": "/models/xd500-r7/lod1.glb",
+          "sizeMb": 2.9
+        },
+        {
+          "level": 2,
+          "url": "/models/xd500-r7/lod2.glb",
+          "sizeMb": 0.48
+        }
+      ]
+    },
+    {
+      "id": "xd500-r8",
+      "name": "XD500 drive, frame R8",
+      "lods": [
+        {
+          "level": 0,
+          "url": "/models/xd500-r8/lod0.glb",
+          "sizeMb": 22.0
+        },
+        {
+          "level": 1,
+          "url": "/models/xd500-r8/lod1.glb",
+          "sizeMb": 4.4
+        },
+        {
+          "level": 2,
+          "url": "/models/xd500-r8/lod2.glb",
+          "sizeMb": 0.73
+        }
+      ]
+    },
+    {
+      "id": "xd500-r9",
+      "name": "XD500 drive, frame R9",
+      "lods": [
+        {
+          "level": 0,
+          "url": "/models/xd500-r9/lod0.glb",
+          "sizeMb": 38.0
+        },
+        {
+          "level": 1,
+          "url": "/models/xd500-r9/lod1.glb",
+          "sizeMb": 7.6
+        },
+        {
+          "level": 2,
+          "url": "/models/xd500-r9/lod2.glb",
+          "sizeMb": 1.27
+        }
+      ]
+    },
+    {
+      "id": "cx800-0600",
+      "name": "CX800 cabinet, 600 mm",
+      "lods": [
+        {
+          "level": 0,
+          "url": "/models/cx800-0600/lod0.glb",
+          "sizeMb": 12.0
+        },
+        {
+          "level": 1,
+          "url": "/models/cx800-0600/lod1.glb",
+          "sizeMb": 2.4
+        },
+        {
+          "level": 2,
+          "url": "/models/cx800-0600/lod2.glb",
+          "sizeMb": 0.4
+        }
+      ]
+    },
+    {
+      "id": "cx800-0800",
+      "name": "CX800 cabinet, 800 mm",
+      "lods": [
+        {
+          "level": 0,
+          "url": "/models/cx800-0800/lod0.glb",
+          "sizeMb": 16.5
+        },
+        {
+          "level": 1,
+          "url": "/models/cx800-0800/lod1.glb",
+          "sizeMb": 3.3
+        },
+        {
+          "level": 2,
+          "url": "/models/cx800-0800/lod2.glb",
+          "sizeMb": 0.55
+        }
+      ]
+    },
+    {
+      "id": "cx800-1200",
+      "name": "CX800 cabinet, 1200 mm",
+      "lods": [
+        {
+          "level": 0,
+          "url": "/models/cx800-1200/lod0.glb",
+          "sizeMb": 24.0
+        },
+        {
+          "level": 1,
+          "url": "/models/cx800-1200/lod1.glb",
+          "sizeMb": 4.8
+        },
+        {
+          "level": 2,
+          "url": "/models/cx800-1200/lod2.glb",
+          "sizeMb": 0.8
+        }
+      ]
+    },
+    {
+      "id": "sp100-s1",
+      "name": "SP100 switchgear panel S1",
+      "lods": [
+        {
+          "level": 0,
+          "url": "/models/sp100-s1/lod0.glb",
+          "sizeMb": 8.0
+        },
+        {
+          "level": 1,
+          "url": "/models/sp100-s1/lod1.glb",
+          "sizeMb": 1.6
+        },
+        {
+          "level": 2,
+          "url": "/models/sp100-s1/lod2.glb",
+          "sizeMb": 0.27
+        }
+      ]
+    },
+    {
+      "id": "sp100-s2",
+      "name": "SP100 switchgear panel S2",
+      "lods": [
+        {
+          "level": 0,
+          "url": "/models/sp100-s2/lod0.glb",
+          "sizeMb": 11.0
+        },
+        {
+          "level": 1,
+          "url": "/models/sp100-s2/lod1.glb",
+          "sizeMb": 2.2
+        },
+        {
+          "level": 2,
+          "url": "/models/sp100-s2/lod2.glb",
+          "sizeMb": 0.37
+        }
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "code": "XD500-R5-022-4",
+      "productId": "XD500",
+      "frame": "R5",
+      "ratedPowerKw": 22,
+      "voltage": 400,
+      "ipRating": "IP21",
+      "dimensionsMm": {
+        "w": 240,
+        "d": 330,
+        "h": 600
+      },
+      "options": [
+        "EMC filter C2",
+        "Safe torque off",
+        "Braking chopper"
+      ],
+      "modelId": "xd500-r5"
+    },
+    {
+      "code": "XD500-R5-030-4",
+      "productId": "XD500",
+      "frame": "R5",
+      "ratedPowerKw": 30,
+      "voltage": 400,
+      "ipRating": "IP21",
+      "dimensionsMm": {
+        "w": 240,
+        "d": 330,
+        "h": 600
+      },
+      "options": [
+        "EMC filter C2",
+        "Safe torque off",
+        "Braking chopper"
+      ],
+      "modelId": "xd500-r5"
+    },
+    {
+      "code": "XD500-R6-037-4",
+      "productId": "XD500",
+      "frame": "R6",
+      "ratedPowerKw": 37,
+      "voltage": 400,
+      "ipRating": "IP21",
+      "dimensionsMm": {
+        "w": 300,
+        "d": 370,
+        "h": 700
+      },
+      "options": [
+        "EMC filter C2",
+        "Safe torque off",
+        "Braking chopper"
+      ],
+      "modelId": "xd500-r6"
+    },
+    {
+      "code": "XD500-R6-045-4",
+      "productId": "XD500",
+      "frame": "R6",
+      "ratedPowerKw": 45,
+      "voltage": 400,
+      "ipRating": "IP21",
+      "dimensionsMm": {
+        "w": 300,
+        "d": 370,
+        "h": 700
+      },
+      "options": [
+        "EMC filter C2",
+        "Safe torque off",
+        "Braking chopper"
+      ],
+      "modelId": "xd500-r6"
+    },
+    {
+      "code": "XD500-R6-055-4",
+      "productId": "XD500",
+      "frame": "R6",
+      "ratedPowerKw": 55,
+      "voltage": 400,
+      "ipRating": "IP21",
+      "dimensionsMm": {
+        "w": 300,
+        "d": 370,
+        "h": 700
+      },
+      "options": [
+        "EMC filter C2",
+        "Safe torque off",
+        "Braking chopper"
+      ],
+      "modelId": "xd500-r6"
+    },
+    {
+      "code": "XD500-R7-075-4",
+      "productId": "XD500",
+      "frame": "R7",
+      "ratedPowerKw": 75,
+      "voltage": 400,
+      "ipRating": "IP21",
+      "dimensionsMm": {
+        "w": 330,
+        "d": 390,
+        "h": 800
+      },
+      "options": [
+        "EMC filter C2",
+        "Safe torque off",
+        "Braking chopper"
+      ],
+      "modelId": "xd500-r7"
+    },
+    {
+      "code": "XD500-R7-090-4",
+      "productId": "XD500",
+      "frame": "R7",
+      "ratedPowerKw": 90,
+      "voltage": 400,
+      "ipRating": "IP21",
+      "dimensionsMm": {
+        "w": 330,
+        "d": 390,
+        "h": 800
+      },
+      "options": [
+        "EMC filter C2",
+        "Safe torque off",
+        "Braking chopper"
+      ],
+      "modelId": "xd500-r7"
+    },
+    {
+      "code": "XD500-R8-110-4",
+      "productId": "XD500",
+      "frame": "R8",
+      "ratedPowerKw": 110,
+      "voltage": 400,
+      "ipRating": "IP21",
+      "dimensionsMm": {
+        "w": 380,
+        "d": 420,
+        "h": 950
+      },
+      "options": [
+        "EMC filter C2",
+        "Safe torque off"
+      ],
+      "modelId": "xd500-r8"
+    },
+    {
+      "code": "XD500-R8-132-4",
+      "productId": "XD500",
+      "frame": "R8",
+      "ratedPowerKw": 132,
+      "voltage": 400,
+      "ipRating": "IP21",
+      "dimensionsMm": {
+        "w": 380,
+        "d": 420,
+        "h": 950
+      },
+      "options": [
+        "EMC filter C2",
+        "Safe torque off"
+      ],
+      "modelId": "xd500-r8"
+    },
+    {
+      "code": "XD500-R9-160-4",
+      "productId": "XD500",
+      "frame": "R9",
+      "ratedPowerKw": 160,
+      "voltage": 400,
+      "ipRating": "IP21",
+      "dimensionsMm": {
+        "w": 450,
+        "d": 480,
+        "h": 1100
+      },
+      "options": [
+        "EMC filter C2",
+        "Safe torque off"
+      ],
+      "modelId": "xd500-r9"
+    },
+    {
+      "code": "XD500-R9-200-4",
+      "productId": "XD500",
+      "frame": "R9",
+      "ratedPowerKw": 200,
+      "voltage": 400,
+      "ipRating": "IP21",
+      "dimensionsMm": {
+        "w": 450,
+        "d": 480,
+        "h": 1100
+      },
+      "options": [
+        "EMC filter C2",
+        "Safe torque off"
+      ],
+      "modelId": "xd500-r9"
+    },
+    {
+      "code": "XD500-R9-250-4",
+      "productId": "XD500",
+      "frame": "R9",
+      "ratedPowerKw": 250,
+      "voltage": 400,
+      "ipRating": "IP21",
+      "dimensionsMm": {
+        "w": 450,
+        "d": 480,
+        "h": 1100
+      },
+      "options": [
+        "EMC filter C2",
+        "Safe torque off"
+      ],
+      "modelId": "xd500-r9"
+    },
+    {
+      "code": "CX800-0600",
+      "productId": "CX800",
+      "ipRating": "IP54",
+      "dimensionsMm": {
+        "w": 600,
+        "d": 600,
+        "h": 2000
+      },
+      "options": [
+        "Plinth 100 mm",
+        "Roof fan"
+      ],
+      "modelId": "cx800-0600"
+    },
+    {
+      "code": "CX800-0800",
+      "productId": "CX800",
+      "ipRating": "IP54",
+      "dimensionsMm": {
+        "w": 800,
+        "d": 600,
+        "h": 2000
+      },
+      "options": [
+        "Plinth 100 mm",
+        "Roof fan"
+      ],
+      "modelId": "cx800-0800"
+    },
+    {
+      "code": "CX800-1200",
+      "productId": "CX800",
+      "ipRating": "IP54",
+      "dimensionsMm": {
+        "w": 1200,
+        "d": 600,
+        "h": 2000
+      },
+      "options": [
+        "Plinth 100 mm",
+        "Roof fan"
+      ],
+      "modelId": "cx800-1200"
+    },
+    {
+      "code": "SP100-S1",
+      "productId": "SP100",
+      "voltage": 400,
+      "ipRating": "IP31",
+      "dimensionsMm": {
+        "w": 1500,
+        "d": 500,
+        "h": 1200
+      },
+      "options": [
+        "Main breaker 630 A"
+      ],
+      "modelId": "sp100-s1"
+    },
+    {
+      "code": "SP100-S2",
+      "productId": "SP100",
+      "voltage": 400,
+      "ipRating": "IP31",
+      "dimensionsMm": {
+        "w": 1800,
+        "d": 500,
+        "h": 1200
+      },
+      "options": [
+        "Main breaker 630 A"
+      ],
+      "modelId": "sp100-s2"
+    }
+  ]
+}

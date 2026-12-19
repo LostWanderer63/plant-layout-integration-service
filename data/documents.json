@@ -1,0 +1,17 @@
+{
+  "documents": [
+    { "id": "DOC-1001", "title": "XD500 drive datasheet", "kind": "datasheet", "language": "en", "sizeKb": 840, "products": ["XD500"] },
+    { "id": "DOC-1002", "title": "XD500 EU declaration of conformity", "kind": "certificate", "language": "en", "sizeKb": 210, "products": ["XD500"] },
+    { "id": "DOC-1003", "title": "XD500 UL certificate", "kind": "certificate", "language": "en", "sizeKb": 190, "products": ["XD500"] },
+    { "id": "DOC-1005", "title": "XD500 frame R5 wiring diagram", "kind": "wiring_diagram", "language": "en", "sizeKb": 1250, "products": ["XD500"], "frames": ["R5"] },
+    { "id": "DOC-1006", "title": "XD500 frame R6 wiring diagram", "kind": "wiring_diagram", "language": "en", "sizeKb": 1310, "products": ["XD500"], "frames": ["R6"] },
+    { "id": "DOC-1007", "title": "XD500 frame R7 wiring diagram", "kind": "wiring_diagram", "language": "en", "sizeKb": 1420, "products": ["XD500"], "frames": ["R7"] },
+    { "id": "DOC-1008", "title": "XD500 frame R8 wiring diagram", "kind": "wiring_diagram", "language": "en", "sizeKb": 1530, "products": ["XD500"], "frames": ["R8"] },
+    { "id": "DOC-1009", "title": "XD500 frame R9 wiring diagram", "kind": "wiring_diagram", "language": "en", "sizeKb": 1610, "products": ["XD500"], "frames": ["R9"] },
+    { "id": "DOC-1010", "title": "XD500 service manual (internal)", "kind": "manual", "language": "en", "sizeKb": 9800, "products": ["XD500"], "roles": ["sales_engineer", "administrator"] },
+    { "id": "DOC-2001", "title": "CX800 cabinet datasheet", "kind": "datasheet", "language": "en", "sizeKb": 620, "products": ["CX800"] },
+    { "id": "DOC-2002", "title": "CX800 cabinet wiring diagram", "kind": "wiring_diagram", "language": "en", "sizeKb": 1100, "products": ["CX800"] },
+    { "id": "DOC-3001", "title": "SP100 panel datasheet", "kind": "datasheet", "language": "en", "sizeKb": 540, "products": ["SP100"] },
+    { "id": "DOC-3002", "title": "SP100 type test certificate (IEC 61439)", "kind": "certificate", "language": "en", "sizeKb": 260, "products": ["SP100"] }
+  ]
+}

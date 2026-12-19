@@ -1,0 +1,105 @@
+{
+  "_note": "Mock ERP price data. Prices are invented.",
+  "countries": {
+    "DE": {
+      "currency": "EUR",
+      "rate": 1,
+      "extraLeadDays": 0
+    },
+    "US": {
+      "currency": "USD",
+      "rate": 1.1,
+      "extraLeadDays": 12
+    },
+    "GB": {
+      "currency": "GBP",
+      "rate": 0.86,
+      "extraLeadDays": 5
+    },
+    "IN": {
+      "currency": "INR",
+      "rate": 95,
+      "extraLeadDays": 18
+    },
+    "VN": {
+      "currency": "VND",
+      "rate": 28000,
+      "extraLeadDays": 21
+    }
+  },
+  "customerGroups": {
+    "standard": 1,
+    "utilities": 0.92,
+    "oem": 0.85
+  },
+  "variants": {
+    "XD500-R5-022-4": {
+      "listPriceEur": 2990,
+      "leadTimeDays": 10
+    },
+    "XD500-R5-030-4": {
+      "listPriceEur": 3750,
+      "leadTimeDays": 10
+    },
+    "XD500-R6-037-4": {
+      "listPriceEur": 4420,
+      "leadTimeDays": 12
+    },
+    "XD500-R6-045-4": {
+      "listPriceEur": 5180,
+      "leadTimeDays": 12
+    },
+    "XD500-R6-055-4": {
+      "listPriceEur": 6120,
+      "leadTimeDays": 12
+    },
+    "XD500-R7-075-4": {
+      "listPriceEur": 8020,
+      "leadTimeDays": 15
+    },
+    "XD500-R7-090-4": {
+      "listPriceEur": 9450,
+      "leadTimeDays": 15
+    },
+    "XD500-R8-110-4": {
+      "listPriceEur": 11350,
+      "leadTimeDays": 22
+    },
+    "XD500-R8-132-4": {
+      "listPriceEur": 13440,
+      "leadTimeDays": 22
+    },
+    "XD500-R9-160-4": {
+      "listPriceEur": 16100,
+      "leadTimeDays": 30
+    },
+    "XD500-R9-200-4": {
+      "listPriceEur": 19900,
+      "leadTimeDays": 30
+    },
+    "XD500-R9-250-4": {
+      "listPriceEur": 24650,
+      "leadTimeDays": 30
+    },
+    "CX800-0600": {
+      "listPriceEur": 4200,
+      "leadTimeDays": 21
+    },
+    "CX800-0800": {
+      "listPriceEur": 4800,
+      "leadTimeDays": 21
+    },
+    "CX800-1200": {
+      "listPriceEur": 6000,
+      "leadTimeDays": 21
+    },
+    "SP100-S1": {
+      "listPriceEur": 6800,
+      "leadTimeDays": 28
+    },
+    "SP100-S2": {
+      "listPriceEur": 8900,
+      "leadTimeDays": 28
+    }
+  }
+}

@@ -1,0 +1,107 @@
+name: Deploy
+# Ships main to the EC2 instance made by deploy/aws/ec2.yml, once CI has passed
+# on it, or a chosen commit when run by hand (to roll back, for example).
+# It does nothing until the repository has these variables (Settings > Secrets
+# and variables > Actions > Variables):
+#   AWS_REGION            the stack's region
+#   AWS_DEPLOY_ROLE_ARN   the stack's DeployRoleArn output
+#   AWS_STACK_NAME        optional, default integration-service
+on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Commit to deploy (default, the latest on main)
+        required: false
+
+permissions:
+  contents: read
+  id-token: write # to sign in to AWS with GitHub's OIDC token, no stored keys
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+env:
+  STACK_NAME: ${{ vars.AWS_STACK_NAME || 'integration-service' }}
+
+jobs:
+  deploy:
+    if: >-
+      vars.AWS_DEPLOY_ROLE_ARN != '' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || inputs.ref || github.sha }}
+
+      - name: Commit
+        id: commit
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION }}
+
+      - name: Read the stack's outputs
+        run: |
+          aws cloudformation describe-stacks --stack-name "$STACK_NAME" \
+            --query 'Stacks[0].Outputs' --output json > outputs.json
+          for key in RepositoryUri InstanceId LogGroupName ServiceUrl; do
+            echo "$key=$(jq -r --arg k "$key" '.[] | select(.OutputKey == $k) | .OutputValue' outputs.json)" >> "$GITHUB_ENV"
+          done
+
+      - uses: aws-actions/amazon-ecr-login@v2
+
+      - name: Build and push the image
+        env:
+          SHA: ${{ steps.commit.outputs.sha }}
+        run: |
+          IMAGE="$RepositoryUri:$SHA"
+          if docker manifest inspect "$IMAGE" >/dev/null 2>&1; then
+            echo "$IMAGE is already in ECR"
+          else
+            docker build -t "$IMAGE" .
+            docker push "$IMAGE"
+          fi
+          echo "IMAGE=$IMAGE" >> "$GITHUB_ENV"
+
+      - name: Run it on the instance
+        env:
+          SHA: ${{ steps.commit.outputs.sha }}
+          REGION: ${{ vars.AWS_REGION }}
+        run: |
+          script=$(gzip -9c deploy/aws/deploy.sh | base64 -w0)
+          command="echo $script | base64 -d | gunzip > /tmp/deploy.sh && IMAGE='$IMAGE' AWS_REGION='$REGION' LOG_GROUP='$LogGroupName' bash /tmp/deploy.sh"
+          id=$(aws ssm send-command \
+            --instance-ids "$InstanceId" \
+            --document-name AWS-RunShellScript \
+            --comment "deploy $SHA" \
+            --parameters "$(jq -cn --arg c "$command" '{commands: [$c], executionTimeout: ["900"]}')" \
+            --query Command.CommandId --output text)
+          status=Pending
+          for _ in $(seq 1 180); do
+            sleep 5
+            status=$(aws ssm get-command-invocation --command-id "$id" --instance-id "$InstanceId" \
+              --query Status --output text 2>/dev/null || echo Pending)
+            case "$status" in Pending|InProgress|Delayed) ;; *) break ;; esac
+          done
+          aws ssm get-command-invocation --command-id "$id" --instance-id "$InstanceId" \
+            --query '[StandardOutputContent, StandardErrorContent]' --output text || true
+          echo "Run Command status: $status"
+          test "$status" = Success
+
+      - name: Check it from outside
+        run: |
+          for _ in $(seq 1 20); do
+            if curl -fsS "$ServiceUrl/health"; then exit 0; fi
+            sleep 3
+          done
+          exit 1

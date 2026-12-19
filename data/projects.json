@@ -1,0 +1,118 @@
+{
+  "_note": "Stands in for the host projects API, which owns projects and layouts.",
+  "projects": [
+    {
+      "id": "P-24117",
+      "name": "Water plant pump room",
+      "country": "DE",
+      "customerGroup": "utilities",
+      "version": 1,
+      "items": [
+        {
+          "id": "CAB-01",
+          "type": "cabinet",
+          "variantCode": "CX800-0800",
+          "modelId": "cx800-0800",
+          "position": {
+            "x": 2,
+            "z": 1.5
+          },
+          "rotation": 0,
+          "rev": 1
+        },
+        {
+          "id": "DRV-01",
+          "type": "drive",
+          "variantCode": "XD500-R6-045-4",
+          "modelId": "xd500-r6",
+          "position": {
+            "x": 4,
+            "z": 1.5
+          },
+          "rotation": 0,
+          "rev": 1,
+          "sizingInput": {
+            "motorPowerKw": 37,
+            "voltage": 400,
+            "loadPercent": 100
+          }
+        },
+        {
+          "id": "DRV-02",
+          "type": "drive",
+          "variantCode": "XD500-R7-075-4",
+          "modelId": "xd500-r7",
+          "position": {
+            "x": 5,
+            "z": 1.5
+          },
+          "rotation": 0,
+          "rev": 1,
+          "sizingInput": {
+            "motorPowerKw": 55,
+            "voltage": 400,
+            "loadPercent": 100
+          }
+        },
+        {
+          "id": "DRV-03",
+          "type": "drive",
+          "variantCode": "XD500-R7-090-4",
+          "modelId": "xd500-r7",
+          "position": {
+            "x": 6,
+            "z": 1.5
+          },
+          "rotation": 0,
+          "rev": 1,
+          "sizingInput": {
+            "motorPowerKw": 75,
+            "voltage": 400,
+            "loadPercent": 100
+          }
+        },
+        {
+          "id": "DRV-04",
+          "type": "drive",
+          "variantCode": "XD500-R7-090-4",
+          "modelId": "xd500-r7",
+          "position": {
+            "x": 7,
+            "z": 1.5
+          },
+          "rotation": 0,
+          "rev": 1,
+          "sizingInput": {
+            "motorPowerKw": 75,
+            "voltage": 400,
+            "loadPercent": 100
+          }
+        },
+        {
+          "id": "CAB-02",
+          "type": "cabinet",
+          "variantCode": "CX800-1200",
+          "modelId": "cx800-1200",
+          "position": {
+            "x": 10,
+            "z": 1.5
+          },
+          "rotation": 0,
+          "rev": 1
+        },
+        {
+          "id": "PNL-S1",
+          "type": "panel",
+          "variantCode": "SP100-S1",
+          "modelId": "sp100-s1",
+          "position": {
+            "x": 14,
+            "z": 3
+          },
+          "rotation": 90,
+          "rev": 1
+        }
+      ]
+    }
+  ]
+}

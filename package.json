@@ -1,0 +1,32 @@
+{
+  "name": "integration-service",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Integration service (backend-for-frontend) that feeds the workspace sidebar from mocked sizing, catalogue, pricing and document systems",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "prestart": "node scripts/check-node.mjs",
+    "start": "node --experimental-strip-types --disable-warning=ExperimentalWarning src/main.ts",
+    "live": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/live.ts",
+    "host-notice": "node --experimental-strip-types --disable-warning=ExperimentalWarning scripts/host-notice.ts",
+    "pretest": "node scripts/check-node.mjs",
+    "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test --test-reporter=spec \"test/**/*.test.ts\"",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@fastify/websocket": "^11.3.8",
+    "@modelcontextprotocol/server": "^2.6.0",
+    "@redis/client": "^6.4.0",
+    "fastify": "^5.12.10",
+    "jose": "^6.3.1"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@types/node": "^22.20.8",
+    "@types/ws": "^8.18.2",
+    "typescript": "~6.0.3"
+  }
+}
