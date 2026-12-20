@@ -2,6 +2,8 @@
 
 Part B of the backend assessment: the service that feeds the workspace sidebar. It mocks the sizing tool, the catalogue, the ERP pricing service, the document library and an OpenID Connect identity provider, and serves the sidebar, re-size and BOM endpoints on top of them.
 
+**Live demo:** https://3-25-102-225.sslip.io (one EC2 instance with Docker, see [docs/deploy-aws.md](docs/deploy-aws.md)). Get a token from https://3-25-102-225.sslip.io/dev/token?role=sales_engineer (or `channel_partner`, `administrator`), then use the `curl` examples below with that address instead of `http://127.0.0.1:3000`.
+
 ## Running it
 
 You need Node.js 22.12 or newer (Node 24 LTS is fine). Node runs the TypeScript directly, so there's no build step.

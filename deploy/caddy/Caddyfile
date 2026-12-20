@@ -1,0 +1,12 @@
+# The live demo's Caddy site (~/caddy/Caddyfile on the instance). Caddy gets a
+# Let's Encrypt certificate for the name by itself. See docs/deploy-aws.md.
+3-25-102-225.sslip.io {
+	# Demo tokens from the mock identity provider
+	handle /dev/token* {
+		reverse_proxy integration-service:4100
+	}
+	# Everything else: the API, the WebSocket at /live, MCP at /api/mcp
+	handle {
+		reverse_proxy integration-service:3000
+	}
+}
